@@ -1,0 +1,30 @@
+{
+  "experiment": "chi_force_postulate_v2",
+  "timestamp": "2026-02-28T01:25:40.496862+00:00",
+  "backend": "ibm_fez",
+  "shots": 8192,
+  "mitigation": "TREX",
+  "mode": "single_angle",
+  "lattice": {
+    "n_protofilaments": 13,
+    "helix_start": 3,
+    "n_rings": 2,
+    "total_qubits": 26,
+    "edges": 52
+  },
+  "results": [
+    {
+      "rzz_angle_rad": 1.5707963267948966,
+      "rzz_angle_deg": 90.0,
+      "fidelity_vacuum": 0.8272705078125,
+      "noise_floor": 0.1727294921875,
+      "fidelity_topological_raw": 3.2338854714152624e-07,
+      "fidelity_linear_raw": 0.23636597421492272,
+      "fidelity_topological_corrected": 0.0,
+      "fidelity_linear_corrected": 0.06363648202742272,
+      "delta_fidelity_raw": -0.2363656508263756,
+      "delta_fidelity_corrected": -0.06363648202742272,
+      "advantage_percent": -100.0
+    }
+  ]
+}
